@@ -1,0 +1,68 @@
+const products = [
+   {
+      id: 1,
+      title: 'Wireless Headphones',
+      price: 89.99,
+      category: 'Electronics',
+      color: 'Black',
+      image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600',
+   },
+   {
+      id: 2,
+      title: 'Smart Watch',
+      price: 129.99,
+      category: 'Electronics',
+      color: 'White',
+      image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600',
+   },
+   {
+      id: 3,
+      title: 'Running Sneakers',
+      price: 75.5,
+      category: 'Fashion',
+      color: 'Red',
+      image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600',
+   },
+   {
+      id: 4,
+      title: 'Classic Backpack',
+      price: 54.99,
+      category: 'Accessories',
+      color: 'Black',
+      image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600',
+   },
+   {
+      id: 5,
+      title: 'Digital Camera',
+      price: 249.99,
+      category: 'Electronics',
+      color: 'Black',
+      image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600',
+   },
+   {
+      id: 6,
+      title: 'Modern Sunglasses',
+      price: 39.99,
+      category: 'Accessories',
+      color: 'Blue',
+      image: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600',
+   },
+   {
+      id: 7,
+      title: 'Minimalist Chair',
+      price: 189.99,
+      category: 'Home',
+      color: 'White',
+      image: 'https://images.unsplash.com/photo-1503602642458-232111445657?w=600',
+   },
+   {
+      id: 8,
+      title: 'Leather Wristwatch',
+      price: 99.99,
+      category: 'Fashion',
+      color: 'Brown',
+      image: 'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600',
+   },
+];
+
+export default products;
